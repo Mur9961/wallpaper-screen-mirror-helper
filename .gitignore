@@ -1,0 +1,5 @@
+helper.log
+test_run/
+*.user
+bin/
+obj/
